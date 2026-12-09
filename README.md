@@ -84,6 +84,11 @@ OPENAI_API_KEY=... python3 scripts/manyo_voc_automation.py run --llm
 결과: 12개 분류 케이스 + 집계 정합성 → 전부 통과
 ```
 
+### 배포
+
+- 데모 페이지는 GitHub Pages로 공개되어 있습니다 — **https://alnnm092222-cloud.github.io/manyo-voc-ai-automation/**
+- 사이트 원본은 이 저장소의 `docs/` 이고, 게시 브랜치는 `gh-pages` 입니다(`docs/` 내용을 그대로 올린 정적 사본). `docs/`를 수정하면 `gh-pages`에도 같은 내용을 올려 주세요.
+
 ### 저장소 구조
 
 ```
